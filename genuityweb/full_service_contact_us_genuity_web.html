@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | Genuity Web</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#b7c4ff",
+                    "tertiary-fixed": "#d3e4fe",
+                    "primary-fixed": "#dde1ff",
+                    "surface-container": "#eceef0",
+                    "tertiary-container": "#57677e",
+                    "surface-dim": "#d8dadc",
+                    "secondary-fixed": "#dae2fd",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "primary-container": "#0052ff",
+                    "primary": "#003ec7",
+                    "outline-variant": "#c3c5d9",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "background": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "primary-fixed-dim": "#b7c4ff",
+                    "on-primary-container": "#dfe3ff",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed": "#131b2e",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "surface-bright": "#f7f9fb",
+                    "surface": "#f7f9fb",
+                    "on-surface": "#191c1e",
+                    "tertiary": "#3f4f65",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#434656",
+                    "surface-tint": "#004ced",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#dae2fd",
+                    "inverse-surface": "#2d3133",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-secondary-container": "#5c647a",
+                    "surface-variant": "#e0e3e5",
+                    "on-tertiary-container": "#d6e6ff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#565e74",
+                    "outline": "#737688",
+                    "on-primary-fixed": "#001452",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#0038b6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-base": "32px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "section-gap": "80px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0 4px 20px -2px rgba(0, 62, 199, 0.04), 0 2px 10px -2px rgba(0, 0, 0, 0.02);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 glass nav-glass border-b border-slate-100/50 shadow-sm">
+<div class="max-w-7xl mx-auto px-8 h-20 flex justify-between items-center">
+<a href="index.html" class="transform hover:scale-105 transition-transform duration-300">
+<img src="images/logo.webp" alt="Genuity Web" class="h-12 w-auto"/>
+</a>
+<div class="hidden md:flex gap-8 items-center">
+<!-- Services Dropdown -->
+<div class="relative group">
+<a class="text-slate-600 font-medium font-['Arial',sans-serif] tracking-tighter hover:text-blue-500 transition-colors duration-200 flex items-center gap-1" href="#">
+Services <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</a>
+<div class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-xl border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+<a class="block px-4 py-3 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-600 rounded-t-lg" href="comprehensive_services_genuity_web.html">Web Development</a>
+<a class="block px-4 py-3 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-600" href="comprehensive_services_genuity_web.html">Mobile Apps</a>
+<a class="block px-4 py-3 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-600" href="comprehensive_services_genuity_web.html">IT Consulting</a>
+<a class="block px-4 py-3 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-600" href="comprehensive_services_genuity_web.html">Digital Strategy</a>
+<a class="block px-4 py-3 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-600 rounded-b-lg" href="comprehensive_services_genuity_web.html">SME Services</a>
+</div>
+</div>
+<a class="text-slate-600 font-medium font-['Arial',sans-serif] tracking-tighter hover:text-blue-500 transition-colors duration-200" href="advanced_solutions_genuity_web.html">Solutions</a>
+<a class="text-slate-600 font-medium font-['Arial',sans-serif] tracking-tighter hover:text-blue-500 transition-colors duration-200" href="in_depth_case_studies_genuity_web.html">Case Studies</a>
+<a class="text-slate-600 font-medium font-['Arial',sans-serif] tracking-tighter hover:text-blue-500 transition-colors duration-200" href="detailed_about_us_genuity_web.html">About</a>
+<a class="text-blue-600 border-b-2 border-blue-600 font-bold font-['Arial',sans-serif] tracking-tighter" href="full_service_contact_us_genuity_web.html">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-md tracking-wider hover:brightness-110 transition-all active:opacity-70">
+                Get a Quote
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative py-section-gap overflow-hidden bg-white">
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" data-alt="subtle mathematical grid pattern on a clean white surface with technical blueprint aesthetic" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDz4i4VfJBuYoiZGmq_1zdEFkKhYaPUC-3kVIuWuy9Umfc1wTC5YEcFU3wuqRzxA7nwMQx_pZMoyjOf1Ondapdm11O2D8uQM2pbzfNcMQGe33H9Pn9uv9pX2MVhouGaVgwBLnMGr3RQ40MA_MhX9xxymu9JAgZcsE22Fxbp3BmyefKfm1iJ69GSJaHnJ1QUbvHyqza1FexD8YZIFFfnaljdJYOTcXnHL_FZRhm2hn5p8VvpBShhAPp-tmvEfdc-tgBh-7Ml91NCCRCm');"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 bg-primary-fixed text-on-primary-fixed rounded text-xs font-label-md tracking-widest mb-6">Global Connectivity</span>
+<h1 class="font-headline-xl text-on-background mb-8 leading-none">Precise Solutions for a <span class="text-primary">Connected World.</span></h1>
+<p class="font-body-lg text-secondary max-w-2xl mb-12">
+                        Genuity Web bridges technical complexity and corporate vision across three continents. Reach out to our expert consultants to initiate your digital transformation.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Content Grid -->
+<section class="max-w-7xl mx-auto px-8 pb-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Form Column -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-lowest p-10 rounded-xl ambient-shadow border border-slate-100">
+<h2 class="font-headline-lg mb-8">Request a Consultation</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">FULL NAME</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary focus:ring-offset-2 h-12 px-4" placeholder="Enter your full name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">WORK EMAIL</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary focus:ring-offset-2 h-12 px-4" placeholder="Enter your email address" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">SUBJECT</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary focus:ring-offset-2 h-12 px-4 appearance-none">
+<option>Select a subject</option>
+<option>Web Development</option>
+<option>Mobile App Development</option>
+<option>IT Consulting</option>
+<option>Digital Strategy</option>
+<option>SME Services</option>
+<option>Other</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">SERVICE INTERESTED IN</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary focus:ring-offset-2 h-12 px-4 appearance-none">
+<option>Select a service</option>
+<option>Custom Web Development</option>
+<option>Mobile App Design & Development</option>
+<option>Strategic Consulting & Planning</option>
+<option>Ongoing Support & Optimization</option>
+<option>Others</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">PROJECT BRIEF</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg focus:ring-2 focus:ring-primary focus:ring-offset-2 p-4" placeholder="Tell us about your project or inquiry..." rows="6"></textarea>
+</div>
+<button class="w-full md:w-auto bg-primary text-on-primary px-12 py-4 rounded-lg font-label-md tracking-widest shadow-lg shadow-primary/20 hover:brightness-110 transition-all flex items-center justify-center gap-3" type="submit">
+                                Submit RFP <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Sidebar Column -->
+<div class="lg:col-span-4 space-y-gutter">
+<!-- Quick Help Sidebar -->
+<div class="bg-surface-container p-8 rounded-xl border border-slate-200">
+<h3 class="font-headline-md mb-6">Quick Help</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<div>
+<p class="font-label-md text-primary">TECHNICAL SUPPORT</p>
+<p class="text-body-md font-medium">hello@genuityweb.com</p>
+<p class="text-xs text-secondary-container mt-1">24/7 Enterprise Tier</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 bg-tertiary-container rounded-lg flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<p class="font-label-md text-tertiary">SALES ENQUIRIES</p>
+<p class="text-body-md font-medium">+92 333 2344157</p>
+<p class="text-xs text-secondary-container mt-1">Mon-Fri, 9AM-6PM PST</p>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-slate-300/50">
+<p class="text-body-md text-secondary italic">"Precision in communication is the cornerstone of technical excellence."</p>
+</div>
+</div>
+<!-- Client Portal Prompt -->
+<div class="bg-slate-900 text-white p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<h4 class="font-headline-md mb-2">Client Portal</h4>
+<p class="text-slate-400 text-sm mb-6">Existing clients can manage projects and access documentation directly.</p>
+<a class="inline-flex items-center gap-2 text-primary-fixed font-label-md tracking-tighter hover:underline" href="#">
+                                Login to Genuity <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10 rotate-12 transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined !text-[120px]" style="font-variation-settings: 'FILL' 1;">terminal</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Headquarters Section -->
+<section class="bg-surface-container-lowest py-section-gap border-t border-slate-100">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-12">
+<h2 class="font-headline-lg">Global Headquarters</h2>
+<p class="text-secondary font-body-md mt-2">Strategic presence in the world's leading financial and tech hubs.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Karachi -->
+<div class="group">
+<div class="h-64 rounded-xl overflow-hidden mb-6 ambient-shadow relative">
+<img alt="Karachi Office" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="images/company-team.jpg">
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold tracking-widest">PKT</div>
+</div>
+<h4 class="font-headline-md mb-2">Karachi</h4>
+<p class="text-secondary text-sm leading-relaxed mb-4">
+                            Business Bay, Main Boulevard<br/>
+                            Karachi, Sindh<br/>
+                            Pakistan
+                        </p>
+<a class="text-primary font-label-md inline-flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                            View Map <span class="material-symbols-outlined text-sm">map</span>
+</a>
+</div>
+<!-- Online -->
+<div class="group">
+<div class="h-64 rounded-xl overflow-hidden mb-6 ambient-shadow relative">
+<img alt="Online Services" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="images/hero-dashboard.jpg">
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold tracking-widest">24/7</div>
+</div>
+<h4 class="font-headline-md mb-2">Online Support</h4>
+<p class="text-secondary text-sm leading-relaxed mb-4">
+                            Available globally<br/>
+                            Email or call us anytime<br/>
+                            We respond within 24 hours
+                        </p>
+<a class="text-primary font-label-md inline-flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                            Email Us <span class="material-symbols-outlined text-sm">email</span>
+</a>
+</div>
+<!-- Consultations -->
+<div class="group">
+<div class="h-64 rounded-xl overflow-hidden mb-6 ambient-shadow relative">
+<img alt="Consultation" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="images/project-finstep.jpg">
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold tracking-widest">Book</div>
+</div>
+<h4 class="font-headline-md mb-2">Book Consultation</h4>
+<p class="text-secondary text-sm leading-relaxed mb-4">
+                            Free 30-minute call<br/>
+                            Discuss your project needs<br/>
+                            Get expert advice
+                        </p>
+<a class="text-primary font-label-md inline-flex items-center gap-1 hover:gap-2 transition-all" href="full_service_contact_us_genuity_web.html">
+                            Schedule <span class="material-symbols-outlined text-sm">event</span>
+</a>
+</div>
+</div>
+<p class="text-secondary text-sm leading-relaxed mb-4">
+                            Stockenstrasse 1, 8002<br/>
+                            Zürich<br/>
+                            Switzerland
+                        </p>
+<a class="text-primary font-label-md inline-flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                            View Map <span class="material-symbols-outlined text-sm">map</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 w-full pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="col-span-2 md:col-span-1">
+<a href="index.html" class="logo-hover block">
+<img src="images/logo.webp" alt="Genuity Web" class="h-10 w-auto mb-4"/>
+</a>
+<p class="text-slate-500 font-["Arial",sans-serif] text-sm pr-8">
+                    Premium enterprise technology solutions delivered with mathematical precision and Swiss-grade reliability.
+                </p>
+</div>
+<div>
+<h5 class="font-label-md text-slate-900 mb-6 tracking-wider">Services</h5>
+<ul class="space-y-3">
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Cloud Computing</a></li>
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Cybersecurity</a></li>
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">AI Integration</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-slate-900 mb-6 tracking-wider">Solutions</h5>
+<ul class="space-y-3">
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Enterprise</a></li>
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">SME</a></li>
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Case Studies</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-slate-900 mb-6 tracking-wider">Company</h5>
+<ul class="space-y-3">
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Our Team</a></li>
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Locations</a></li>
+<li><a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors underline-offset-4 hover:underline" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 font-["Arial",sans-serif] text-sm">© 2024 Genuity Web. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 font-["Arial",sans-serif] text-sm hover:text-slate-900 transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script src="animations.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 100
+  });
+</script>
+</body></html>

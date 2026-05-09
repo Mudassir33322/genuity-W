@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Genuity Web</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#b7c4ff",
+                    "tertiary-fixed": "#d3e4fe",
+                    "primary-fixed": "#dde1ff",
+                    "surface-container": "#eceef0",
+                    "tertiary-container": "#57677e",
+                    "surface-dim": "#d8dadc",
+                    "secondary-fixed": "#dae2fd",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e6e8ea",
+                    "primary-container": "#0052ff",
+                    "primary": "#003ec7",
+                    "outline-variant": "#c3c5d9",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "background": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "primary-fixed-dim": "#b7c4ff",
+                    "on-primary-container": "#dfe3ff",
+                    "on-background": "#191c1e",
+                    "on-secondary-fixed": "#131b2e",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "surface-bright": "#f7f9fb",
+                    "surface": "#f7f9fb",
+                    "on-surface": "#191c1e",
+                    "tertiary": "#3f4f65",
+                    "on-secondary": "#ffffff",
+                    "on-surface-variant": "#434656",
+                    "surface-tint": "#004ced",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#dae2fd",
+                    "inverse-surface": "#2d3133",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-secondary-container": "#5c647a",
+                    "surface-variant": "#e0e3e5",
+                    "on-tertiary-container": "#d6e6ff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#565e74",
+                    "outline": "#737688",
+                    "on-primary-fixed": "#001452",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#0038b6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-base": "32px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "section-gap": "80px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0 4px 20px -2px rgba(0, 62, 199, 0.04), 0 2px 8px -1px rgba(0, 0, 0, 0.02);
+        }
+        .service-sidebar {
+            background: linear-gradient(135deg, #f7f9fb 0%, #eceef0 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass nav-glass border-b border-slate-100/50 dark:border-slate-800/50 shadow-sm">
+<div class="max-w-7xl mx-auto px-8 h-20 flex justify-between items-center">
+<a href="index.html" class="transform hover:scale-105 transition-transform duration-300">
+<img src="images/logo.webp" alt="Genuity Web" class="h-12 w-auto"/>
+</a>
+<div class="hidden md:flex items-center gap-10">
+<!-- Services Dropdown -->
+<div class="relative group">
+<a class="text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 font-Arial uppercase tracking-tighter font-bold cursor-pointer flex items-center gap-1" href="#">
+Services <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</a>
+<div class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-xl border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+<a class="block px-4 py-3 text-[14px] text-slate-600 hover:bg-blue-50 hover:text-blue-600 rounded-t-lg" href="comprehensive_services_genuity_web.html">Web Development</a>
+<a class="block px-4 py-3 text-[14px] text-slate-600 hover:bg-blue-50 hover:text-blue-600" href="comprehensive_services_genuity_web.html">Mobile Apps</a>
+<a class="block px-4 py-3 text-[14px] text-slate-600 hover:bg-blue-50 hover:text-blue-600" href="comprehensive_services_genuity_web.html">IT Consulting</a>
+<a class="block px-4 py-3 text-[14px] text-slate-600 hover:bg-blue-50 hover:text-blue-600" href="comprehensive_services_genuity_web.html">Digital Strategy</a>
+<a class="block px-4 py-3 text-[14px] text-slate-600 hover:bg-blue-50 hover:text-blue-600 rounded-b-lg" href="comprehensive_services_genuity_web.html">SME Services</a>
+</div>
+</div>
+<a class="text-slate-700 font-medium text-[15px] uppercase hover:text-blue-600 transition-all duration-200" href="advanced_solutions_genuity_web.html">Solutions</a>
+<a class="text-slate-700 font-medium text-[15px] uppercase hover:text-blue-600 transition-all duration-200" href="in_depth_case_studies_genuity_web.html">Case Studies</a>
+<a class="text-slate-700 font-medium text-[15px] uppercase hover:text-blue-600 transition-all duration-200" href="detailed_about_us_genuity_web.html">About</a>
+<a class="text-slate-700 font-medium text-[15px] uppercase hover:text-blue-600 transition-all duration-200" href="full_service_contact_us_genuity_web.html">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label-md tracking-wider uppercase hover:brightness-110 transition-all shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]" onclick="window.location.href='full_service_contact_us_genuity_web.html'">
+                Get a Quote
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<header class="relative h-[614px] flex items-center overflow-hidden bg-primary overflow-hidden">
+<div class="absolute inset-0 opacity-20">
+<img alt="" class="w-full h-full object-cover" data-alt="Abstract network of glowing blue data points and lines representing global connectivity and high-speed digital infrastructure in space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpIfBrIrxD8Fkc4x5WeaNa8j7qoonofpEikdIVIVCnWwliLaMlJgyG2La1dbp3dXNPQ1yVrz8_C5tys_s3hLOuQdlD4yuxp472tMPVJ8Sf2tk1fUwbyF45QHOU8EityPtl-ohk_yuX-MPyprRkuwW_zPVqMju0m0VSmnWwADQC4lXVm994gixgvLJBWso52izYog0hBgK_ly7V3ESMIzQinBMGKWWRlXycV2VRaJ5cpbgPhi9rvL6uBYJtgtTkOilAm8QXuZnHEUlv"/>
+</div>
+<div class="max-w-7xl mx-auto px-8 w-full relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block px-3 py-1 bg-primary-container text-on-primary-container text-label-md uppercase tracking-widest rounded-sm mb-6">Expertise &amp; Execution</span>
+<h1 class="text-headline-xl text-white font-headline-xl mb-6">World-Class Digital <br/><span class="text-primary-fixed">Engineering Services</span></h1>
+<p class="text-body-lg text-primary-fixed-dim max-w-xl">We architect, build, and secure the digital foundations for global enterprises. Technical precision meets strategic foresight.</p>
+</div>
+</div>
+</header>
+<!-- Main Services Loop -->
+<div class="max-w-7xl mx-auto px-8 py-20 space-y-32">
+<!-- Section 1: Custom Software Development -->
+<section class="grid grid-cols-12 gap-12">
+<div class="col-span-12 lg:col-span-8">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Custom Software Development</h2>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-xl ambient-shadow border border-slate-100 mb-12">
+<p class="text-body-lg text-on-surface-variant mb-10">We deliver full-lifecycle software engineering—from ideation and architecture to deployment and scaling. Our focus is on high-performance, resilient systems that drive competitive advantage.</p>
+<div class="grid md:grid-cols-2 gap-8 mb-10">
+<div>
+<h4 class="text-label-md uppercase text-primary mb-4">Core Features</h4>
+<ul class="space-y-3 text-body-md text-on-surface">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Modern Microservices</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Event-Driven Architecture</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Cloud-Native Development</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> API-First Ecosystems</li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md uppercase text-primary mb-4">Key Benefits</h4>
+<ul class="space-y-3 text-body-md text-on-surface">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-lg">arrow_forward</span> Faster Time-to-Market</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-lg">arrow_forward</span> Reduced Technical Debt</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-lg">arrow_forward</span> Elastic Scalability</li>
+</ul>
+</div>
+</div>
+<img alt="Coding interface" class="w-full h-80 object-cover rounded-lg" data-alt="Macro view of high-resolution computer screen showing complex software code with elegant syntax highlighting in a dark studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9nZNh8PjIc3qP4Xlw7eZ2atC8haJ2EDbvEcfCiUnqxNcm23R0DwKVbih_5MkJ5gpRAlb_dA65wbhTuk9kuOyO3R7FEX9faU1pCl_zf79Bd4tGlc-l6GtJhkf7Jcj0KmYMn3IjGdyNhZj3Tro5n00OW4_Tjma8KpVE5secz-yaWEg_4tfq221JtYUS-bidEvDC0BtcCElWHkIYXtd9mahtr90tdhr30gXLCrVfRW8cmsc3taLYekm_ubW7xB5Gvh9YmN_eU-LJlHOx"/>
+</div>
+</div>
+<aside class="col-span-12 lg:col-span-4">
+<div class="service-sidebar p-8 rounded-xl h-full border border-surface-variant">
+<h3 class="text-headline-md font-headline-md mb-6">Our Approach</h3>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">01</div>
+<div>
+<h5 class="font-bold text-on-surface">Discovery &amp; Design</h5>
+<p class="text-body-md text-on-surface-variant">Intensive technical workshops to align architecture with business logic.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">02</div>
+<div>
+<h5 class="font-bold text-on-surface">Agile Sprints</h5>
+<p class="text-body-md text-on-surface-variant">Continuous delivery cycles with integrated QA and stakeholder feedback.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">03</div>
+<div>
+<h5 class="font-bold text-on-surface">Observability</h5>
+<p class="text-body-md text-on-surface-variant">Deployment with full monitoring, logging, and performance tuning.</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</section>
+<!-- Section 2: Cloud Migration (Bento Style) -->
+<section>
+<div class="flex items-center gap-4 mb-12">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Cloud Migration &amp; Strategy</h2>
+</div>
+<div class="grid grid-cols-12 gap-6">
+<div class="col-span-12 md:col-span-7 bg-primary p-12 rounded-xl text-white">
+<h3 class="text-headline-md font-headline-md mb-6">Accelerated Multi-Cloud Adoption</h3>
+<p class="text-body-lg text-primary-fixed-dim mb-10">We specialize in seamless migrations to Azure, AWS, and GCP. Whether it's lift-and-shift or comprehensive re-architecting, we ensure zero-downtime transitions.</p>
+<div class="flex flex-wrap gap-4">
+<span class="px-4 py-2 bg-white/10 rounded-full text-label-md">AWS Certified</span>
+<span class="px-4 py-2 bg-white/10 rounded-full text-label-md">Azure Gold Partner</span>
+<span class="px-4 py-2 bg-white/10 rounded-full text-label-md">GCP Professional</span>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5 bg-surface-container-lowest p-10 rounded-xl ambient-shadow border border-slate-100">
+<h4 class="text-label-md uppercase text-primary mb-6">The Benefit</h4>
+<div class="space-y-6">
+<div>
+<h5 class="font-bold text-on-surface">40% Cost Reduction</h5>
+<p class="text-body-md text-on-surface-variant">Average infrastructure savings through automated resource optimization.</p>
+</div>
+<div class="h-px bg-slate-100"></div>
+<div>
+<h5 class="font-bold text-on-surface">99.99% Uptime</h5>
+<p class="text-body-md text-on-surface-variant">Global redundancy patterns ensuring enterprise reliability.</p>
+</div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest p-8 rounded-xl ambient-shadow border border-slate-100 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-3xl mb-4">settings_suggest</span>
+<h4 class="font-bold mb-2">Automated Provisioning</h4>
+<p class="text-body-md text-on-surface-variant">Infrastructure as Code (IaC) using Terraform and Ansible.</p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest p-8 rounded-xl ambient-shadow border border-slate-100 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-3xl mb-4">security</span>
+<h4 class="font-bold mb-2">Cloud Compliance</h4>
+<p class="text-body-md text-on-surface-variant">SOC2, HIPAA, and GDPR-compliant cloud architectures.</p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest p-8 rounded-xl ambient-shadow border border-slate-100 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-3xl mb-4">analytics</span>
+<h4 class="font-bold mb-2">Cost Governance</h4>
+<p class="text-body-md text-on-surface-variant">Real-time FinOps monitoring to prevent cloud waste.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Data Analytics & AI -->
+<section class="grid grid-cols-12 gap-12">
+<aside class="col-span-12 lg:col-span-4 order-2 lg:order-1">
+<div class="service-sidebar p-8 rounded-xl h-full border border-surface-variant">
+<h3 class="text-headline-md font-headline-md mb-6">Our Data Strategy</h3>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">A</div>
+<div>
+<h5 class="font-bold text-on-surface">Data Ingestion</h5>
+<p class="text-body-md text-on-surface-variant">Unifying siloed data streams into a single source of truth.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">B</div>
+<div>
+<h5 class="font-bold text-on-surface">ML Modeling</h5>
+<p class="text-body-md text-on-surface-variant">Custom algorithms for predictive forecasting and automation.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">C</div>
+<div>
+<h5 class="font-bold text-on-surface">Visualization</h5>
+<p class="text-body-md text-on-surface-variant">Executive dashboards that translate data into actionable insights.</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="col-span-12 lg:col-span-8 order-1 lg:order-2">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">insights</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Data Analytics, AI &amp; ML</h2>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-xl ambient-shadow border border-slate-100">
+<p class="text-body-lg text-on-surface-variant mb-10">Transform raw data into strategic intelligence. We build the pipelines and intelligence layers that allow enterprises to predict market shifts before they happen.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="p-2 bg-secondary-container rounded-lg">
+<span class="material-symbols-outlined text-primary">psychology</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Predictive Analytics</h4>
+<p class="text-body-md text-on-surface-variant">Identify trends and mitigate risks using historical data modeling.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-2 bg-secondary-container rounded-lg">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Generative AI</h4>
+<p class="text-body-md text-on-surface-variant">Secure LLM implementations for internal productivity and automation.</p>
+</div>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden border border-slate-100">
+<img alt="Data dashboard" class="w-full h-full object-cover" data-alt="Modern clean data dashboard with sleek blue charts and graphs displayed on a high-resolution terminal screen in a minimalist workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB3DdTqPqzKa5-o_jfIUY4DIfvUEE9z10RMZZeMIs1XO5zyN43B0yepp4Z2nJLB4unGviLm6ikBfTb65ZK32QgYzfDUho5YF9Cla-uAk_bsYvo1elmUiu58C-RSQ9G8flxq0RBG4unjry10FIKZwAEJLGz4EMiN159pTZckN3iRJM3SQSQyFQDbSIsxsFxyDGbAD5Ofe5djmOL69E-ruc4hZo477vjMa3EgE3YjKWEDYyfmwS_s3710HVbDXfDly4QIimq-2DcU3cv"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Cybersecurity (Zero Trust) -->
+<section class="bg-on-background rounded-2xl p-12 text-white relative overflow-hidden">
+<div class="absolute right-0 top-0 w-1/3 h-full opacity-10">
+<span class="material-symbols-outlined text-[300px]" style="font-variation-settings: 'FILL' 1;">admin_panel_settings</span>
+</div>
+<div class="relative z-10 grid grid-cols-12 gap-12">
+<div class="col-span-12 lg:col-span-7">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary-fixed text-4xl">verified_user</span>
+<h2 class="text-headline-lg font-headline-lg">Cybersecurity &amp; Zero Trust</h2>
+</div>
+<p class="text-body-lg text-slate-300 mb-10">In an era of sophisticated threats, perimeter security is no longer enough. We implement Zero Trust architectures that protect your assets from the inside out.</p>
+<div class="grid grid-cols-2 gap-8">
+<div class="border-l-2 border-primary-fixed pl-6">
+<h4 class="text-label-md uppercase text-primary-fixed mb-2">Defense</h4>
+<p class="text-body-md">Managed Detection and Response (MDR) &amp; SOC Integration.</p>
+</div>
+<div class="border-l-2 border-primary-fixed pl-6">
+<h4 class="text-label-md uppercase text-primary-fixed mb-2">Identity</h4>
+<p class="text-body-md">Advanced IAM with Biometric &amp; Multi-Factor Authentication.</p>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 flex flex-col justify-center">
+<div class="bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/10">
+<h4 class="font-bold mb-4">Security Assessment</h4>
+<p class="text-body-md text-slate-300 mb-6">Get a comprehensive audit of your current posture and a roadmap for hardening your systems.</p>
+<button class="w-full bg-white text-primary font-bold py-3 rounded-lg hover:bg-slate-100 transition-colors">Request Audit</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: ERP & Digital Transformation -->
+<section class="grid grid-cols-12 gap-12">
+<div class="col-span-12 lg:col-span-8">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">corporate_fare</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">ERP &amp; Digital Transformation</h2>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-xl ambient-shadow border border-slate-100">
+<div class="grid md:grid-cols-2 gap-10">
+<div>
+<h3 class="text-headline-md font-headline-md mb-4">Enterprise Orchestration</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Modernizing legacy SAP and Oracle environments into agile, cloud-integrated ecosystems that power entire organizations.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 font-bold text-on-surface">
+<span class="material-symbols-outlined text-primary">sync_alt</span> Legacy Modernization
+                                    </li>
+<li class="flex items-center gap-3 font-bold text-on-surface">
+<span class="material-symbols-outlined text-primary">hub</span> System Interoperability
+                                    </li>
+<li class="flex items-center gap-3 font-bold text-on-surface">
+<span class="material-symbols-outlined text-primary">groups</span> Change Management
+                                    </li>
+</ul>
+</div>
+<div class="bg-slate-50 rounded-lg p-6 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-6xl text-primary mb-4">rebase_edit</span>
+<h4 class="font-bold mb-2">Process Automation</h4>
+<p class="text-body-md text-on-surface-variant">Reducing manual entry by up to 85% through intelligent workflow engines.</p>
+</div>
+</div>
+</div>
+</div>
+<aside class="col-span-12 lg:col-span-4">
+<div class="service-sidebar p-8 rounded-xl h-full border border-surface-variant">
+<h3 class="text-headline-md font-headline-md mb-6">Our Approach</h3>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">01</div>
+<div>
+<h5 class="font-bold text-on-surface">Gap Analysis</h5>
+<p class="text-body-md text-on-surface-variant">Deep audit of current business processes and technology bottlenecks.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">02</div>
+<div>
+<h5 class="font-bold text-on-surface">Integration Path</h5>
+<p class="text-body-md text-on-surface-variant">Architecting the middleware to connect modern apps with core ERP.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-primary font-bold text-xl">03</div>
+<div>
+<h5 class="font-bold text-on-surface">Scale &amp; Optimize</h5>
+<p class="text-body-md text-on-surface-variant">Phased rollout with continuous optimization of new workflows.</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+</section>
+</div>
+<!-- CTA Section -->
+<section class="bg-primary-container py-24">
+<div class="max-w-7xl mx-auto px-8 text-center">
+<h2 class="text-headline-xl text-white font-headline-xl mb-8">Ready to Architect Your Future?</h2>
+<p class="text-body-lg text-on-primary-container max-w-2xl mx-auto mb-12">Consult with our lead engineers to map out your digital transformation roadmap.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-white btn-hover text-primary px-10 py-4 rounded-lg font-bold uppercase tracking-widest hover:brightness-105 transition-all" onclick="window.location.href='full_service_contact_us_genuity_web.html'">Schedule Consultation</button>
+<button class="bg-transparent border-2 border-white btn-hover text-white px-10 py-4 rounded-lg font-bold uppercase tracking-widest hover:bg-white/10 transition-all">Download Services PDF</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 w-full pt-16 pb-8 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-2 md:grid-cols-4 gap-12">
+<div>
+<a href="index.html" class="logo-hover block">
+<img src="images/logo.webp" alt="Genuity Web" class="h-12 w-auto mb-4"/>
+</a>
+<p class="text-slate-500 dark:text-slate-400 font-Arial] text-sm pr-4">Precision engineering for the modern enterprise. We build what matters.</p>
+</div>
+<div>
+<h4 class="text-blue-600 dark:text-blue-400 font-bold mb-6 text-sm uppercase">Services</h4>
+<ul class="space-y-3">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="comprehensive_services_genuity_web.html">Cloud Computing</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="comprehensive_services_genuity_web.html">Cybersecurity</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="comprehensive_services_genuity_web.html">AI Integration</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-blue-600 dark:text-blue-400 font-bold mb-6 text-sm uppercase">Solutions</h4>
+<ul class="space-y-3">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="advanced_solutions_genuity_web.html">Enterprise</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="advanced_solutions_genuity_web.html">SME</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="in_depth_case_studies_genuity_web.html">Case Studies</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-blue-600 dark:text-blue-400 font-bold mb-6 text-sm uppercase">Contact</h4>
+<ul class="space-y-3">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="detailed_about_us_genuity_web.html">Our Team</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="full_service_contact_us_genuity_web.html">Contact</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors underline-offset-4 hover:underline text-sm font-Arial]" href="full_service_contact_us_genuity_web.html">New York</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-100 dark:border-slate-800 text-center md:text-left flex flex-col md:flex-row justify-between items-center">
+<p class="text-slate-500 dark:text-slate-400 font-Arial] text-sm">&copy; 2024 Genuity Web. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-500 dark:text-slate-400 font-Arial] text-sm hover:text-slate-900 dark:hover:text-white transition-colors" href="detailed_about_us_genuity_web.html">Privacy</a>
+<a class="text-slate-500 dark:text-slate-400 font-Arial] text-sm hover:text-slate-900 dark:hover:text-white transition-colors" href="detailed_about_us_genuity_web.html">Terms</a>
+</div>
+</div>
+</footer>
+<script src="animations.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 100
+  });
+</script>
+</body></html>
